@@ -1,0 +1,13 @@
+{
+  "name": "domutils",
+  "version": "4.1.2",
+  "description": "domutils 4.x + 4.0에서 빠진 3.x 함수 재수출 (GHSA-42h4-gpjh-8xhf)",
+  "private": true,
+  "type": "module",
+  "main": "./index.js",
+  "exports": "./index.js",
+  "dependencies": {
+    "domhandler": "^6.0.0",
+    "domutils-patched": "npm:domutils@^4.1.2"
+  }
+}
